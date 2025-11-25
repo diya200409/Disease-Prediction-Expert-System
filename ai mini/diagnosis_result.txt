@@ -1,0 +1,5 @@
+🩺 Potential Diagnoses:
+ - Flu
+ - COVID-19
+
+Notes: These diseases contain the entered symptoms (partial match). See a doctor for definitive diagnosis.

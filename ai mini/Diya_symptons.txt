@@ -1,0 +1,6 @@
+Selected symptoms (4): body aches, cough, fatigue, fever
+
+🩺 POTENTIAL DIAGNOSES (ordered by relevance):
+  1. Flu
+
+⚠️ Note: These are potential matches based only on symptom overlap. Clinical tests and doctor evaluation are required.
